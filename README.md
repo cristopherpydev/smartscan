@@ -12,3 +12,10 @@ This app is intended to ease the inventoring actions of an enterprise by allowin
 * Scan & associate QR codes for new stock entries.
 
 This App is in its alpha version, a showcase of how this ERP works, aiming normally to local businesses. 
+
+# Future updates comming down in v1.1 
+
+## Web SPA Dashboard
+A Web Dashboard with real time metrics to show at every moment the real stockage!
+
+- The web Dashboard will consume the server API in order to fetch real time data with an updating service.
