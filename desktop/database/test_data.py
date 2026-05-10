@@ -9,8 +9,8 @@ def insert_test_data(cursor:object, conn:object):
     Foo data to test during development.
     '''
     try:
-        data = [('admin', 'admin'), ('unicornpotato', '123')]
-        cursor.executemany(f"INSERT INTO users VALUES (?,?)", data)
+        data = [('admin', 'admin', 'admin'), ('unicornpotato', '123', 'operator')]
+        cursor.executemany(f"INSERT INTO users VALUES (?,?,?)", data)
     except sqlite3.Error as e:
         print(f"There was an error during data insert. {e}")
         return
