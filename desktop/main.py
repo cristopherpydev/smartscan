@@ -1,4 +1,5 @@
-from scripts import api, utils, login
+from scripts import api, login
+from scripts import utils
 import threading
 
 # ========================= concurrency must be set in order to keep alive multiple instances ========================== #
